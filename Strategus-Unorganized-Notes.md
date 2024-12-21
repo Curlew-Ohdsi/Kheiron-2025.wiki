@@ -1,2 +1,2 @@
-** Unorganized Notes on Strategus **
+# Unorganized Notes on Strategus 
 
