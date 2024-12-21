@@ -11,8 +11,8 @@ https://ohdsi.github.io/Strategus/<br/>
 This page is mostly installation instructions and links to pdf versions of the documentation.  <br/>
 This page also includes the following:
 
-### Using Strategus
-> The high-level steps in using Strategus consists of the following:<br/>
+> #### Using Strategus
+The high-level steps in using Strategus consists of the following:<br/>
 1.) Create the analysis specification for the study: <br/>
 [Creating Analysis Specification](https://ohdsi.github.io/Strategus/articles/CreatingAnalysisSpecification.html)<br/>
 2.) Create the execution settings:<br/>
