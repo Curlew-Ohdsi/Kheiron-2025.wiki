@@ -24,7 +24,7 @@ The high-level steps in using Strategus consists of the following:<br/>
 The Strategus Study Template is a complete Stratgus study that can be used as a starting point to create your own study. 
 To use the template, fork the project into your own repository and replace the contents of study specific files as described in the Strategus Study Template Files to be Modified section below. <br/>
 
-<b>Strategus Study Template Links</b><br/> 
+#### Strategus Study Template Links
 Strategus Study Template Github repo:<br/>
 https://github.com/ohdsi-studies/StrategusStudyRepoTemplate<br/>
 
