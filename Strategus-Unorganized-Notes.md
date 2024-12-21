@@ -20,5 +20,13 @@ The high-level steps in using Strategus consists of the following:<br/>
 3.) Upload the results and use Shiny to view the results:<br/> 
 [Working with Results](https://ohdsi.github.io/Strategus/articles/WorkingWithResults.html)<br/>
 
-Not indented
+Strategus Study Template Github repo:<br/>
+https://github.com/ohdsi-studies/StrategusStudyRepoTemplate<br/>
+
+Strategus Study Template Instructioins:<br/>
+https://github.com/ohdsi-studies/StrategusStudyRepoTemplate/blob/main/template_docs/UsingThisTemplate.md<br/>
+
+
+
+
 
