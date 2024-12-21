@@ -14,7 +14,7 @@ This page also includes the following:
 ### Using Strategus
 The high-level steps in using Strategus consists of the following:
 
-1.) Create the analysis specification for the study: <br/>
+- 1.) Create the analysis specification for the study: <br/>
 [Creating Analysis Specification](https://ohdsi.github.io/Strategus/articles/CreatingAnalysisSpecification.html)<br/>
 2.) Create the execution settings:<br/>
 [Execute Strategus](https://ohdsi.github.io/Strategus/articles/ExecuteStrategus.html) <br/>
