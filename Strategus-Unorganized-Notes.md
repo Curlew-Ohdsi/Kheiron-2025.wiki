@@ -6,6 +6,5 @@ This is a page to keep notes as we're working on understanding Strategus. This i
 Github repository:<br/>
 https://github.com/OHDSI/Strategus 
 
-Main documentation page (introduction):
-
+Main documentation page (introduction):<br/>
 https://ohdsi.github.io/Strategus/
