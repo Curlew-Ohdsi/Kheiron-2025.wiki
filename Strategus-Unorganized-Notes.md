@@ -3,8 +3,7 @@ This is a page to keep notes as we're working on understanding Strategus. This i
 
 ## Strategus Web Pages
 
-Github repository:
-
+Github repository:<br/>
 https://github.com/OHDSI/Strategus 
 
 Main documentation page (introduction):
