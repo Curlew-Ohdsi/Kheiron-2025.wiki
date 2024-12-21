@@ -2,7 +2,7 @@
 This is a page to keep notes as we're working on understanding Strategus. This is an informal page intended to be a scratch pad to get down on (virtual) paper important information as it reveals itself.  
 
 ## Strategus Web Pages
-
+### Strategus
 Github repository (includes rendered README.md):<br/>
 https://github.com/OHDSI/Strategus 
 
@@ -20,6 +20,7 @@ The high-level steps in using Strategus consists of the following:<br/>
 3.) Upload the results and use Shiny to view the results:<br/> 
 [Working with Results](https://ohdsi.github.io/Strategus/articles/WorkingWithResults.html)<br/>
 
+### Strategus Study Template
 Strategus Study Template Github repo:<br/>
 https://github.com/ohdsi-studies/StrategusStudyRepoTemplate<br/>
 
