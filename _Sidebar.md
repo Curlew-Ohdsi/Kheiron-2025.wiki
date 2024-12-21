@@ -1,2 +1,2 @@
 **Documentation**
-*[[Strategus Unorganized Notes]]
+* [[Strategus Unorganized Notes]]
