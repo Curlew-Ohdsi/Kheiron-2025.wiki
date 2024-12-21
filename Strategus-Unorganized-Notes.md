@@ -12,14 +12,13 @@ This page is mostly installation instructions and links to pdf versions of the d
 This page also includes the following:
 
 ### Using Strategus
-The high-level steps in using Strategus consists of the following:
-
-> 1.) Create the analysis specification for the study: <br/>
+> The high-level steps in using Strategus consists of the following:<br/>
+1.) Create the analysis specification for the study: <br/>
 [Creating Analysis Specification](https://ohdsi.github.io/Strategus/articles/CreatingAnalysisSpecification.html)<br/>
 2.) Create the execution settings:<br/>
 [Execute Strategus](https://ohdsi.github.io/Strategus/articles/ExecuteStrategus.html) <br/>
 3.) Upload the results and use Shiny to view the results:<br/> 
 [Working with Results](https://ohdsi.github.io/Strategus/articles/WorkingWithResults.html)<br/>
 
-
+Not indented
 
