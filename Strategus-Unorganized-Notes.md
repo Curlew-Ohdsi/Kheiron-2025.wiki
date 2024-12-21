@@ -1,2 +1,6 @@
 # Unorganized Notes on Strategus 
+This is a page to keep notes as we're working on understanding Strategus. This is an informal page intended to be a scratch pad to get down on (virtual) paper important information as it reveals itself.  
+
+## Strategus Web Pages
+
 
