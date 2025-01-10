@@ -23,6 +23,8 @@ The high-level steps in using Strategus consists of the following:<br/>
 ### Install R Environment
 https://ohdsi.github.io/Hades/rSetup.html 
 
+Note: you need to set the version of R used by RStudio.  
+
 ### Install Python Reticulate Environment
 https://ohdsi.github.io/PatientLevelPrediction/articles/InstallationGuide.html#creating-python-reticulate-environment
 
