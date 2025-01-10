@@ -31,6 +31,11 @@ https://github.com/ohdsi-studies/StrategusStudyRepoTemplate<br/>
 Strategus Study Template Instructioins:<br/>
 https://github.com/ohdsi-studies/StrategusStudyRepoTemplate/blob/main/template_docs/UsingThisTemplate.md<br/>
 
+## Fork, Create a Branch, clone and checkout your new branch
+Fork from here:
+
+
+
 #### Strategus Study Template Files to be Modified
 
 
