@@ -20,6 +20,12 @@ The high-level steps in using Strategus consists of the following:<br/>
 3.) Upload the results and use Shiny to view the results:<br/> 
 [Working with Results](https://ohdsi.github.io/Strategus/articles/WorkingWithResults.html)<br/>
 
+### Install R Environment
+https://ohdsi.github.io/Hades/rSetup.html 
+
+### Install Python Reticulate Environment
+https://ohdsi.github.io/PatientLevelPrediction/articles/InstallationGuide.html#creating-python-reticulate-environment
+
 ### Strategus Study Template
 The Strategus Study Template is a complete Stratgus study that can be used as a starting point to create your own study. 
 To use the template, fork the project into your own repository and replace the contents of study specific files as described in the Strategus Study Template Files to be Modified section below. <br/>
