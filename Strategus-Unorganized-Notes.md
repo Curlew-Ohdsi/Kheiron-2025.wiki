@@ -34,6 +34,7 @@ https://github.com/ohdsi-studies/StrategusStudyRepoTemplate/blob/main/template_d
 ## Fork, Create a Branch, clone and checkout your new branch
 Fork from here:
 
+https://github.com/ohdsi-studies/StrategusStudyRepoTemplate
 
 
 #### Strategus Study Template Files to be Modified
