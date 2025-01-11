@@ -28,6 +28,9 @@ Note: you need to set the version of R used by RStudio.
 ### Install Python Reticulate Environment
 https://ohdsi.github.io/PatientLevelPrediction/articles/InstallationGuide.html#creating-python-reticulate-environment
 
+### Generate and Install Github Token
+https://ohdsi.github.io/DatabaseOnSpark/developer-how-tos_gen_dev.html
+
 ### Strategus Study Template
 The Strategus Study Template is a complete Stratgus study that can be used as a starting point to create your own study. 
 To use the template, fork the project into your own repository and replace the contents of study specific files as described in the Strategus Study Template Files to be Modified section below. <br/>
