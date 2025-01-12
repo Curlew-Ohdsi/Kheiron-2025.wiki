@@ -1,6 +1,10 @@
 # Unorganized Notes on Strategus 
 This is a page to keep notes as we're working on understanding Strategus. This is an informal page intended to be a scratch pad to get down on (virtual) paper important information as it reveals itself.  
 
+## Kheiron Web Pages
+Project Task Board:<br/>
+https://github.com/users/Curlew-Ohdsi/projects/1 
+
 ## Strategus Web Pages
 ### Strategus
 Github repository (includes rendered README.md):<br/>
