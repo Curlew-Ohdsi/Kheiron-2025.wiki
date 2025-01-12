@@ -27,6 +27,7 @@ The high-level steps in using Strategus consists of the following:<br/>
 [Working with Results](https://ohdsi.github.io/Strategus/articles/WorkingWithResults.html)<br/>
 
 ### Install R Environment
+<B>RUN AS ADMIN</B><br/>
 https://ohdsi.github.io/Hades/rSetup.html 
 
 Note: you need to set the version of R used by RStudio.  
