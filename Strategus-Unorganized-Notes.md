@@ -5,7 +5,7 @@ This is a page to keep notes as we're working on understanding Strategus. This i
 Issues:<br/>
 https://github.com/Curlew-Ohdsi/Kheiron-2025/issues<br/><br/>
 Project Task Board:<br/>
-https://github.com/users/Curlew-Ohdsi/projects/1 
+https://github.com/users/Curlew-Ohdsi/projects/1 <br/>
 Sharepoint:<br/>
 https://ohdsiorg.sharepoint.com/sites/Workgroup-Open-SourceCommunity-KheironCohort/_layouts/15/Doc.aspx?sourcedoc=%7B55fbfb6d-82e4-42a3-9088-d6bacc5a147c%7D&action=edit&wd=target%28README.one%7C22b360c5-10d4-40e0-aad8-48d37fe7d504%2FWelcome%7C69d25dbc-0e91-4726-be87-5483c4c6ac04%2F%29&wdorigin=NavigationUrl<br/>
 
