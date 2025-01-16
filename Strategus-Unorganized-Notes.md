@@ -51,7 +51,7 @@ https://github.com/ohdsi-studies/StrategusStudyRepoTemplate<br/>
 Strategus Study Template Instructioins:<br/>
 https://github.com/ohdsi-studies/StrategusStudyRepoTemplate/blob/main/template_docs/UsingThisTemplate.md<br/>
 
-## Strategus Study Template Files to be Modified
+## Strategus Modules Documentation
 Documentation for Strategus modules:<br/>
 https://ohdsi.github.io/Strategus/reference/index.html#omop-cdm-hades-modules<br/><br/>
 
